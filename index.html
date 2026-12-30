@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Papicops — photographie</title>
+<meta name="description" content="Papicops, photographe amateur. Des lieux, des villes, et l'histoire derrière chaque photo.">
+<script>if(localStorage.getItem("papicops-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="loader"><span class="label">Papicops — chargement</span><span class="count">0%</span></div>
+
+<header class="top">
+  <a class="logo" href="./">Papicops</a>
+  <nav>
+    <a class="u" href="atlas/">Atlas</a>
+    <a class="u" href="apropos/">À propos</a>
+    <a class="u" href="#projet">Le projet</a>
+    <a class="u" href="https://www.instagram.com/papicops/" target="_blank" rel="noopener">Instagram ↗</a>
+    <button class="theme-btn u" data-theme-toggle>Mode sombre</button>
+  </nav>
+  <button class="menu-btn" data-menu>Menu</button>
+</header>
+
+<div class="overlay">
+  <button class="menu-btn close label" data-menu style="display:block">Fermer</button>
+  <a href="atlas/">Atlas</a>
+  <a href="apropos/">À propos</a>
+  <a href="#projet">Le projet</a>
+  <a href="https://www.instagram.com/papicops/" target="_blank" rel="noopener">Instagram ↗</a>
+  <button class="theme-btn" data-theme-toggle>Mode sombre</button>
+</div>
+
+<section class="hero">
+  <h1><span><i>Regarder</i></span><span><i>plus longtemps.</i></span></h1>
+  <div class="hero-foot">
+    <p>Je m'appelle <mark class="todo">Prénom</mark>, je suis photographe amateur. Je photographie des lieux, surtout ceux que tout le monde croit déjà connaître.</p>
+    <p class="label">Photographie<br><mark class="todo">Lyon</mark> — et ailleurs</p>
+    <span class="label scroll-cue">Défiler ↓</span>
+  </div>
+</section>
+
+<!-- ============ SÉLECTION ============ -->
+<section class="section" id="selection">
+  <div class="section-head reveal">
+    <h2>Derniers lieux</h2>
+    <a class="label u" href="atlas/">Tout l'Atlas →</a>
+  </div>
+
+  <div class="drops">
+    <!-- Les 2 ou 3 derniers lieux. Copier-coller un bloc <a class="drop"> pour en ajouter un. -->
+    <a class="drop reveal" href="lieux/fourviere/">
+      <div class="drop-text">
+        <div class="drop-num">01</div>
+        <h3>Fourvière</h3>
+        <span class="label">Lyon</span><br>
+        <span class="more u">Lire l'histoire →</span>
+      </div>
+      <div class="drop-img"><img src="lieux/fourviere/photo.jpg" alt="Basilique Notre-Dame de Fourvière, Lyon" loading="lazy" data-ph="Photo à venir"></div>
+    </a>
+
+    <div class="drop soon reveal">
+      <div class="drop-text"><div class="drop-num">02</div><h3>???</h3><span class="label">Prochain lieu</span></div>
+      <div class="drop-img"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LE PROJET ============ -->
+<section class="section project" id="projet">
+  <div class="section-head reveal">
+    <h2>Laissées<br>sur place</h2>
+    <span class="label">Le projet en cours</span>
+  </div>
+  <div class="project-intro reveal">
+    <p>Certaines photos ne restent pas chez moi. Je les imprime, je les encadre et je retourne les déposer là où elles ont été prises. Celui qui trouve le cadre le garde.</p>
+    <p>Un QR code au dos mène à la page du lieu dans l'<a class="u" href="atlas/">Atlas</a>, avec l'histoire de la photo et celle du lieu. Tout le process est filmé sur <a class="u" href="https://www.instagram.com/papicops/" target="_blank" rel="noopener">Instagram</a>.</p>
+  </div>
+  <div class="steps reveal">
+    <div><b>01</b><h3>Repérage</h3><p>Choisir le lieu, l'angle et l'heure.</p></div>
+    <div><b>02</b><h3>Prise de vue</h3><p>Revenir autant de fois qu'il faut.</p></div>
+    <div><b>03</b><h3>Retouche</h3><p>Une photo, un rendu final.</p></div>
+    <div><b>04</b><h3>Tirage et cadre</h3><p>Impression, encadrement, QR code au dos.</p></div>
+    <div><b>05</b><h3>Dépôt</h3><p>Le cadre retourne là où il est né.</p></div>
+  </div>
+</section>
+
+<section class="section cta" id="contact">
+  <span class="label">Suivre le projet</span>
+  <h2 class="reveal">Tout se passe<br>sur Instagram.</h2>
+  <p class="reveal">Les repérages, les coulisses et les dépôts. Et si vous avez trouvé un de mes cadres, écrivez-moi : j'aimerais savoir où il a fini.</p>
+  <a class="btn" href="https://www.instagram.com/papicops/" target="_blank" rel="noopener">@papicops ↗</a>
+</section>
+
+<footer class="label">
+  <span>© Papicops 2026</span>
+  <a class="u" href="https://www.instagram.com/papicops/" target="_blank" rel="noopener">Instagram ↗</a>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>

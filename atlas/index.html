@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas — tous les lieux photographiés — Papicops</title>
+<meta name="description" content="Tous les lieux photographiés par Papicops, ville par ville, avec l'histoire de chaque photo.">
+<script>if(localStorage.getItem("papicops-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")</script>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="logo" href="../">Papicops</a>
+  <nav>
+    <a class="u" href="./">Atlas</a>
+    <a class="u" href="../apropos/">À propos</a>
+    <a class="u" href="../#projet">Le projet</a>
+    <a class="u" href="https://www.instagram.com/papicops/" target="_blank" rel="noopener">Instagram ↗</a>
+    <button class="theme-btn u" data-theme-toggle>Mode sombre</button>
+  </nav>
+  <button class="menu-btn" data-menu>Menu</button>
+</header>
+
+<div class="overlay">
+  <button class="menu-btn close label" data-menu style="display:block">Fermer</button>
+  <a href="../">Accueil</a>
+  <a href="./">Atlas</a>
+  <a href="../apropos/">À propos</a>
+  <a href="https://www.instagram.com/papicops/" target="_blank" rel="noopener">Instagram ↗</a>
+  <button class="theme-btn" data-theme-toggle>Mode sombre</button>
+</div>
+
+<section class="page-hero">
+  <span class="label"><b>Tous les lieux</b></span>
+  <h1>Atlas</h1>
+  <div class="row">
+    <p>Chaque lieu que j'ai photographié, ville par ville. Chaque page raconte la photo, et l'histoire de ce qu'elle montre.</p>
+    <!-- Mettre à jour ces compteurs à chaque nouveau lieu -->
+    <span class="label"><b>01</b> lieu &nbsp;·&nbsp; <b>01</b> ville</span>
+  </div>
+</section>
+
+<!-- ============ Une section par ville ============ -->
+<section class="city">
+  <div class="city-head">
+    <h2>Lyon</h2>
+    <span class="label">01 lieu</span>
+  </div>
+  <div class="places">
+    <!-- Un bloc par lieu. Pour un lieu dont le cadre a été déposé : <span class="tag">Cadre déposé</span>,
+         trouvé : <span class="tag found">Cadre trouvé</span>, sans cadre : supprimer le tag. -->
+    <a class="place reveal" href="../lieux/fourviere/">
+      <div class="img"><img src="../lieux/fourviere/photo.jpg" alt="Basilique Notre-Dame de Fourvière, Lyon" loading="lazy" data-ph="Photo à venir"></div>
+      <div class="meta"><span class="label">N°01</span><span class="label tag">Cadre déposé</span></div>
+      <h3>Fourvière</h3>
+    </a>
+  </div>
+</section>
+
+<a class="next-link" href="https://www.instagram.com/papicops/" target="_blank" rel="noopener">
+  <span class="label">Le prochain lieu se prépare</span>
+  <span>Suivre sur Instagram ↗</span>
+</a>
+
+<footer class="label">
+  <span>© Papicops 2026</span>
+  <a class="u" href="https://www.instagram.com/papicops/" target="_blank" rel="noopener">Instagram ↗</a>
+</footer>
+
+<script src="../site.js"></script>
+</body>
+</html>
